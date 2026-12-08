@@ -1,0 +1,62 @@
+{
+ "files": {
+  "onnx-community/whisper-base/config.json": {
+   "size": 2243
+  },
+  "onnx-community/whisper-base/generation_config.json": {
+   "size": 3832
+  },
+  "onnx-community/whisper-base/onnx/decoder_model_merged_q4.onnx": {
+   "size": 123602419,
+   "parts": [
+    "decoder_model_merged_q4.onnx.part00",
+    "decoder_model_merged_q4.onnx.part01"
+   ]
+  },
+  "onnx-community/whisper-base/onnx/decoder_model_merged_quantized.onnx": {
+   "size": 53693315
+  },
+  "onnx-community/whisper-base/onnx/encoder_model.onnx": {
+   "size": 82468078
+  },
+  "onnx-community/whisper-base/onnx/encoder_model_quantized.onnx": {
+   "size": 23201314
+  },
+  "onnx-community/whisper-base/preprocessor_config.json": {
+   "size": 339
+  },
+  "onnx-community/whisper-base/tokenizer.json": {
+   "size": 2480466
+  },
+  "onnx-community/whisper-base/tokenizer_config.json": {
+   "size": 282682
+  },
+  "onnx-community/whisper-tiny/config.json": {
+   "size": 2243
+  },
+  "onnx-community/whisper-tiny/generation_config.json": {
+   "size": 3772
+  },
+  "onnx-community/whisper-tiny/onnx/decoder_model_merged_q4.onnx": {
+   "size": 86713702
+  },
+  "onnx-community/whisper-tiny/onnx/decoder_model_merged_quantized.onnx": {
+   "size": 30719241
+  },
+  "onnx-community/whisper-tiny/onnx/encoder_model.onnx": {
+   "size": 32904992
+  },
+  "onnx-community/whisper-tiny/onnx/encoder_model_quantized.onnx": {
+   "size": 10124990
+  },
+  "onnx-community/whisper-tiny/preprocessor_config.json": {
+   "size": 339
+  },
+  "onnx-community/whisper-tiny/tokenizer.json": {
+   "size": 2480466
+  },
+  "onnx-community/whisper-tiny/tokenizer_config.json": {
+   "size": 282683
+  }
+ }
+}
